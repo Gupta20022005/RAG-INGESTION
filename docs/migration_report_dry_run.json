@@ -1,0 +1,2104 @@
+{
+  "migration_id": "0321f3754232",
+  "started_at": "2026-11-12T07:01:49.919597+00:00",
+  "mode": "dry-run",
+  "collection": "rag_documents",
+  "documents_total": 100,
+  "chunks_total": 539,
+  "documents_migrated": 100,
+  "documents_retained": 83,
+  "documents_reclassified": 1,
+  "documents_quarantined": 16,
+  "documents_requiring_manual_review": 16,
+  "documents_failed": 0,
+  "documents_already_v2": 0,
+  "legacy_org_wide_documents": 12,
+  "legacy_org_wide_chunks": 51,
+  "legacy_principals_with_all": [
+    "demo-token-engineer (retired demo principal: ['engineering', 'all'])",
+    "demo-token-exec (retired demo principal: ['executive', 'finance', 'hr', 'legal', 'engineering', 'sales', 'all'])",
+    "demo-token-finance (retired demo principal: ['finance', 'all'])",
+    "demo-token-hr (retired demo principal: ['hr', 'all'])",
+    "demo-token-legal (retired demo principal: ['legal', 'all'])",
+    "demo-token-sales (retired demo principal: ['sales', 'all'])"
+  ],
+  "bm25": "No persisted BM25 index exists: it is built per request from the access-filtered candidates, so migrated metadata applies immediately.",
+  "validation": {},
+  "backup_collection": null,
+  "errors": [],
+  "documents": [
+    {
+      "doc_id": "00b9d567dd03fb24",
+      "source": "OB-EXEC-MEMO-26-014_Executive_Memo_Q4_2026_Operating_Priorities.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "executive",
+        "finance"
+      ],
+      "legacy_tiers": [
+        "internal",
+        "confidential"
+      ],
+      "new_roles": [
+        "executive",
+        "finance"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "040add8ac117647a",
+      "source": "KP-HR-CAL-2026-H1_Mid_Year_Calibration_Summary_Merchant_Services.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "0783cb95e62efe17",
+      "source": "HD-MKT-BRO-7000-2026_PLC_7000_Series_Product_Brochure.pdf",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: no clear department owner under the corrected rules"
+      ],
+      "chunks": 3,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "08c418af79e9409c",
+      "source": "MC-EXEC-STRAT-2729-v4_Strategic_Plan_2027_2029_Meridian_Next.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "executive"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "0a1cc7eb91fc3aad",
+      "source": "BH-SOPS-CRM-2026Q3_CRM_Data_Quality_and_Adoption_Report_Q3.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance",
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "119b348c40c53f2e",
+      "source": "OB-ENG-MS-INV-1.9_Microservice_Documentation_Inventory_Availability.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 9,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "engineering"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "11bdfb52a81113ff",
+      "source": "HD-QT-2026-31187_Budgetary_Quotation_Redwood_Paper_Controls.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance",
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "1273a6f0d574832d",
+      "source": "HD-ENG-PDM-CORE-0.7_Design_Document_Predictive_Maintenance_Failure_Model.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "engineering",
+        "executive"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "engineering",
+        "executive"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "1bf5481ae63cbeb5",
+      "source": "OB-LEG-CD-26-0092_Cease_and_Desist_Trademark_Orchid_Bay_Life.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "executive",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "executive",
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "203435f30708e081",
+      "source": "KP-SEC-PT-2026-03_Penetration_Test_Report_Merchant_Portal_Q3_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "236d48b7fc815807",
+      "source": "HD-LEG-IPA-26-0731_Confidentiality_and_Invention_Assignment_Agreement.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 11,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "29477af388133c6b",
+      "source": "IM-LEG-PUB-SUP-05_Supplier_Code_of_Conduct_and_Terms_of_Purchase.pdf",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: no clear department owner under the corrected rules"
+      ],
+      "chunks": 2,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "2cbfbb43f67ea18f",
+      "source": "BH-CTR-SLA-26-0388_Software_License_Agreement_Cedar_Valley.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "34e3f2fbad63c084",
+      "source": "BH-SP-2026-0719_Sales_Proposal_Northlake_Population_Health.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "sales"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "sales"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "35ef71a047a479ea",
+      "source": "TL-CTR-2026-SFD-001_Logistics_Services_Agreement_Sunrise_FMCG.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "380e88dbf9da2d80",
+      "source": "IM-ECR-26-0384_ECR_26_0384_CNC_Line_4_Fixture_Revision.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 2,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "engineering"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "39dc4f2a71f62360",
+      "source": "OB-HR-POL-007_Leave_Policy_Singapore.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "41291ec7bcb8fee3",
+      "source": "MC-EXEC-EXP-APAC-01_Business_Expansion_Proposal_APAC_Singapore_Region.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "executive",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive",
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "4215bdcd30bc13c5",
+      "source": "OB-ENG-SAD-OMP-v2.3_Software_Architecture_Document_Omnichannel_Order_Management.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "engineering"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "43ab00e075dcd767",
+      "source": "SE-TRE-PL-002_Project_Larkspur_Acquisition_Financing.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "executive"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "490ab45ac978d352",
+      "source": "TL-GST-26-27-004871_GST_Tax_Invoice_Sunrise_FMCG_Oct_2026.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "legacy classification was flagged for review / came from the failsafe path"
+      ],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal",
+        "restricted"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "49331d3e54b6b28f",
+      "source": "TL-SP-2026-0344-D2_Draft_Proposal_Mahalaxmi_Dedicated_Fleet.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 9,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance",
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "4a5186359c6f6958",
+      "source": "IM-KAP-0042_Key_Account_Profile_Kellerman_Hydraulics.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance",
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "4cd2282caa4a657c",
+      "source": "OB-LEG-PUB-PN-04_Customer_Privacy_Notice.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: no clear department owner under the corrected rules"
+      ],
+      "chunks": 7,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "4d32088533b72416",
+      "source": "OB-FIN-BS-2609_Consolidated_Balance_Sheet_30_Sep_2026.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 6,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "4d49105c9d062f42",
+      "source": "MC-PUB-SEC-WP-2026_Trust_and_Security_Overview_Whitepaper.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: no clear department owner under the corrected rules"
+      ],
+      "chunks": 8,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "4f2a9d194da18f54",
+      "source": "HD-ENG-SDS-0417_System_Design_Specification_Edge_OTA_Update.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 9,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "engineering"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "577a8bd5f61a4155",
+      "source": "HD-HR-TRM-26-0219_Termination_Notice_Position_Elimination.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "5a54ae00b4f81243",
+      "source": "IM-QT-26-10842_Quotation_Delmar_Fluid_Power_Manifolds.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "sales"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "sales"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "5b9ff9e5b2d1ddd8",
+      "source": "MC-HR-OFR-26-0412_Offer_Letter_Senior_Software_Engineer.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "finance",
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "5c036eb303448bca",
+      "source": "TL-LEG-ABC-2026-Q2_Quarterly_Compliance_Report_ABAC_Q2.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "legal"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "legal"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "5cbf4df9f8291360",
+      "source": "MC-HR-POL-012_Recruitment_Selection_Equal_Opportunity_Policy.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "5e3c8481b3a2e7cc",
+      "source": "MC-SOPS-DD-004_Deal_Desk_Process_and_Discount_Approval_Matrix.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance",
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "5fc9f70e51eddc3d",
+      "source": "SE-LEG-NDA-26-0211_NDA_and_Standstill_Project_Meridian_Ridge.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 9,
+      "legacy_roles": [
+        "executive",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive",
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "601d9fc5c487663a",
+      "source": "BH-IA-2026-07_Internal_Audit_Report_Accounts_Payable.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "60bec3d25f005a44",
+      "source": "HD-EXEC-RST-26-001_Corporate_Restructuring_Plan_Motion_and_Drives.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "executive"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "62491c3e74373aa4",
+      "source": "TL-EXEC-COM-26-021_CEO_Memo_New_Operating_Structure.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 6,
+      "legacy_roles": [
+        "executive",
+        "finance"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "executive",
+        "finance"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "64ac610cfe094f8d",
+      "source": "HD-CORPDEV-MA-26-FALCON_Acquisition_Proposal_Project_Falcon_Vektra.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "executive"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "6bb59fdbba3d386c",
+      "source": "TL-DEV-API-TRK-v2.4_Shipment_Tracking_API_Developer_Reference_v2.pdf",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: no clear department owner under the corrected rules"
+      ],
+      "chunks": 3,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "6cb5063c79ae99cf",
+      "source": "HD-SEC-KMP-003_Technical_Manual_Firmware_Signing_Key_Management.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "finance"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "6d67e5b98070e276",
+      "source": "BH-BRD-MIN-2026-Q3_Board_Meeting_Minutes_Q3_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "executive",
+        "finance"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "executive",
+        "finance"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "71882bff8c1f62a3",
+      "source": "IM-HR-DISC-26-054_Final_Written_Warning_R_Bellamy.pdf",
+      "outcome": "quarantined",
+      "reasons": [
+        "legacy classification was flagged for review / came from the failsafe path"
+      ],
+      "chunks": 3,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "7a3f76ea2f4332f7",
+      "source": "MC-CAR-CW-2026Q3_Customer_Account_Review_Calder_Wynn_Q3_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance",
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "7a922fee3a62fa42",
+      "source": "KP-LEG-NDA-26-0147_Mutual_NDA_Kestrel_Vantor.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential",
+        "restricted"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "7b06df3c16e4c105",
+      "source": "MC-PUB-SLA-2026-3_Service_Level_Agreement_Managed_Cloud_Platform.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: no clear department owner under the corrected rules"
+      ],
+      "chunks": 8,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "7cf1aea42943ea26",
+      "source": "SE-PR-2026-11-03_Press_Release_COO_Appointment.pdf",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: no clear department owner under the corrected rules"
+      ],
+      "chunks": 3,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "87246b5a7d68f708",
+      "source": "HD-AR-2025-FH_2025_Annual_Report_Financial_Highlights.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "8a6267c2eb38ac7e",
+      "source": "MC-REN-2026-CW-0233-A2_Renewal_Agreement_Calder_Wynn.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 9,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "8afbb43ad5f91576",
+      "source": "HD-HR-WFR-26-004_Workforce_Reduction_Selection_Matrix_Rockford.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "8e17992e6675a149",
+      "source": "KP-PR-2026-Q3_Press_Release_Q3_2026_Results.pdf",
+      "outcome": "reclassified",
+      "reasons": [
+        "was org-wide; corrected rules found owner ['finance']"
+      ],
+      "chunks": 3,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [
+        "finance"
+      ],
+      "new_tier": "public",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "9118471f376da1bb",
+      "source": "IM-LEG-SET-26-006_Settlement_Agreement_and_Mutual_Release_Pacific_Cast.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 10,
+      "legacy_roles": [
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "9643e1d4fffddee7",
+      "source": "IM-EXEC-CAP-26-009_Capital_Project_Proposal_Smyrna_Aerospace_Plant.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "executive",
+        "finance"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "executive",
+        "finance"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "9737681d66c13504",
+      "source": "OB-HR-OFR-26-0177_Offer_Letter_Regional_Sales_Manager.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 6,
+      "legacy_roles": [
+        "finance",
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "97bd630d647f48b6",
+      "source": "BH-ENG-DB-PHW-3.4_Database_Documentation_Population_Health_Warehouse.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "engineering"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "9d2f21a3afab8886",
+      "source": "BH-ENG-RUN-DEP-014_Production_Deployment_Procedure_BrightPath.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "legacy classification was flagged for review / came from the failsafe path"
+      ],
+      "chunks": 10,
+      "legacy_roles": [
+        "engineering",
+        "executive"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "9fbf6854deced0d6",
+      "source": "SE-BRD-MIN-2026-SP04_Board_Minutes_Executive_Session_Project_Larkspur.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "executive",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive",
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "a5fe102ccf90191e",
+      "source": "KP-LEG-PRIV-26-021_Privileged_Advice_PSD2_SCA_Exposure.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "a624deb8b2cb0439",
+      "source": "OB-LEG-EXC-26-003_Executive_Separation_and_Transition_Agreement_CFO.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "executive",
+        "hr"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive",
+        "hr"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "a8a0414deef2ca5a",
+      "source": "IM-HR-MER-27-GDE_FY2027_Merit_Review_Manager_Guidelines.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "a9c3a18ded8a863f",
+      "source": "IM-EXEC-MA-26-GRANITE_Divestiture_Proposal_Project_Granite_Ironvale_Canada.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "executive"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "aa72beeb3a3bd20e",
+      "source": "SE-IR-PUB-2026-Q3_Letter_to_Unitholders_Q3_2026.pdf",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: no clear department owner under the corrected rules"
+      ],
+      "chunks": 3,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "aee596e593779eb5",
+      "source": "KP-STRAT-EMBER-02_Project_Ember_Competitive_Displacement_Pricing.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "executive",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive",
+        "sales"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "aef86a7445d6d7fe",
+      "source": "HD-PAY-261015-0873_Earnings_Statement_D_Okafor_Oct_2026.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "finance",
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "b018a115db989371",
+      "source": "BH-BRD-SUCC-2026-01_CEO_Succession_Plan.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "executive"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "b158887f99bc1836",
+      "source": "BH-POL-PUB-002_Respectful_Workplace_Public_Policy.pdf",
+      "outcome": "quarantined",
+      "reasons": [
+        "document mixes org-wide and department-scoped chunks (a prior silent all->executive conversion cannot be trusted)"
+      ],
+      "chunks": 2,
+      "legacy_roles": [
+        "hr",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "public",
+        "confidential"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "b164825c7792acd2",
+      "source": "SE-HR-INV-26-009_Grievance_Investigation_Report_SE_HR_INV_26_009.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "bc7ba3c72c476b33",
+      "source": "BH-EXP-2026-09-3314_Expense_Report_P_Raman_Chicago_Sep_2026.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance",
+        "hr"
+      ],
+      "legacy_tiers": [
+        "internal",
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "hr"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "bec254fa75b5a392",
+      "source": "HD-IR-FLASH-3Q26_Earnings_Flash_Preliminary_Q3_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "bfa6dd5bd647a26a",
+      "source": "TL-EXEC-ERM-2026-Q2_Enterprise_Risk_Register_and_Decisions_Log.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "executive",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive",
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "c0817ca28103d2e8",
+      "source": "HD-LEG-LIT-26-018_Complaint_Receipt_Summary_Greenfield_v_Halvorsen.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "legal"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "legal"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "c4c0eda8bfce93d0",
+      "source": "KP-DAR-2026-0233_Discount_Approval_Request_Alpenhof_Retail.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "sales"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "c86498ed1a983c50",
+      "source": "HD-LEG-PRIV-26-009_Privileged_Litigation_Strategy_Greenfield.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 6,
+      "legacy_roles": [
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "c87c83fe11323051",
+      "source": "KP-MKT-PP-2027_Press_Release_Partner_Programme_2027.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "was org-wide by automatic classification: rules match several departments ['finance', 'hr']; cross-departmental access needs reviewer approval"
+      ],
+      "chunks": 6,
+      "legacy_roles": [],
+      "legacy_tiers": [
+        "public"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "cb5c743d31c10e92",
+      "source": "IM-TAX-26-031_FY2026_Q3_Income_Tax_Provision_Memo.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "cc2671390ae0f857",
+      "source": "KP-SEC-AGM-2027-N_Notice_of_Annual_General_Meeting_2027.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "document mixes org-wide and department-scoped chunks (a prior silent all->executive conversion cannot be trusted)"
+      ],
+      "chunks": 5,
+      "legacy_roles": [
+        "executive"
+      ],
+      "legacy_tiers": [
+        "public",
+        "confidential"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": true,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "cc7a1c66fa3d307c",
+      "source": "BH-SEC-PIR-2026-0831_Post_Incident_Review_INC_2026_0831.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "cdc613de21739eb8",
+      "source": "TL-HR-SRL-26-1043_Salary_Revision_Letter_P_Inamdar.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "d094772ff0bbd914",
+      "source": "KP-HR-STD-021_Hybrid_Working_and_Remote_Onboarding_Standard.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 9,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "d0f0227fa28cab26",
+      "source": "BH-LEG-EXE-26-002_Executive_Employment_Agreement_CTO.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "d618271d093f48b1",
+      "source": "MC-FIN-FCST-27-01_FY2027_Revenue_Forecast_Scenarios.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "finance"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "d9b9ff7528a34097",
+      "source": "KP-FIN-IC-2610-IE-UK_Intercompany_Reconciliation_IE_UK_Oct_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "da982e383428447a",
+      "source": "TL-ENG-TRS-RO-008_Technical_Requirements_Dynamic_Route_Optimisation.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "engineering"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "db64d001034bc243",
+      "source": "BH-LEG-MSA-26-017_Master_Services_Agreement_Stratus_Gridworks.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 11,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "decf1f268d017e2c",
+      "source": "OB-SALES-FCST-FY27-v3_FY2027_Wholesale_and_Franchise_Sales_Forecast.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "e3238deb9189753d",
+      "source": "MC-INV-2026-10418_Invoice_Calder_Wynn_Oct_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "finance",
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal",
+        "restricted"
+      ],
+      "new_roles": [
+        "finance",
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "e663ddcf9b66bc9c",
+      "source": "TL-FIN-PAY-2610_Payroll_Register_October_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "finance",
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "e71dd88b4377a317",
+      "source": "HD-SALES-PIPE-2026-W45_North_America_Sales_Pipeline_Report_W45_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "sales"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "sales"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "e995c2aa1f0399a3",
+      "source": "MC-EXEC-LDR-2026-10_Executive_Leadership_Report_October_2026.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "executive",
+        "finance"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "executive",
+        "finance"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "ecd22eede47fa7df",
+      "source": "TL-IT-DRP-2026-02_IT_Disaster_Recovery_Plan_TMS_WMS.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "legacy classification was flagged for review / came from the failsafe path"
+      ],
+      "chunks": 8,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "ece6452c38ead839",
+      "source": "IM-SEC-STD-OT-02_Information_Security_Standard_OT_Network_Access.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "internal",
+        "confidential"
+      ],
+      "new_roles": [
+        "engineering"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "ee274ba3c6a08a44",
+      "source": "SE-LEG-PUB-ACP-03_Anti_Corruption_and_Business_Ethics_Policy.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "hr",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "internal",
+        "confidential"
+      ],
+      "new_roles": [
+        "hr",
+        "legal"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "ef87503c1b0a193c",
+      "source": "KP-ENG-API-PAS-051_Internal_API_Spec_Payment_Authorisation_Service.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 8,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [
+        "engineering"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "f134304a74adf855",
+      "source": "TL-HR-EMP-26-0388_Employment_Agreement_Sr_Manager_Transport_Planning.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "f5c4d9ca70a9e44e",
+      "source": "PDPC-INV-2026-0412_PDPC_Notice_of_Investigation_Orchid_Rewards.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 3,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "f60ccd3437e1b96e",
+      "source": "BH-HR-PA-2026-1186_Annual_Performance_Appraisal_M_Feldman_FY2026.docx",
+      "outcome": "quarantined",
+      "reasons": [
+        "legacy classification was flagged for review / came from the failsafe path"
+      ],
+      "chunks": 7,
+      "legacy_roles": [
+        "engineering"
+      ],
+      "legacy_tiers": [
+        "internal"
+      ],
+      "new_roles": [],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "f670c273c856edd5",
+      "source": "IM-FIN-SOP-004_SOP_Month_End_Financial_Close.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 9,
+      "legacy_roles": [
+        "finance"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "f822fc3a6e1d4068",
+      "source": "MC-FIN-BUD-27-ENG-D04_FY2027_Engineering_Budget_Proposal_Draft.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 4,
+      "legacy_roles": [
+        "finance"
+      ],
+      "legacy_tiers": [
+        "internal",
+        "confidential"
+      ],
+      "new_roles": [
+        "finance"
+      ],
+      "new_tier": "internal",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "fcce17a265d882db",
+      "source": "TL-TAX-REC-2609_GST_ITC_and_TDS_Reconciliation_Sep_2026.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 6,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "restricted"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "restricted",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "ff13d6641b4f38a4",
+      "source": "HD-HR-HBK-2026-US_Employee_Handbook_US_Edition_2026.pdf",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 5,
+      "legacy_roles": [
+        "hr"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "hr"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    },
+    {
+      "doc_id": "ff92ea865d7f20aa",
+      "source": "MC-LEG-DPO-2026-01_Annual_Data_Protection_Compliance_Report_FY2026.docx",
+      "outcome": "retained",
+      "reasons": [],
+      "chunks": 7,
+      "legacy_roles": [
+        "finance",
+        "legal"
+      ],
+      "legacy_tiers": [
+        "confidential"
+      ],
+      "new_roles": [
+        "finance",
+        "legal"
+      ],
+      "new_tier": "confidential",
+      "had_org_wide": false,
+      "failed": false,
+      "error": ""
+    }
+  ]
+}

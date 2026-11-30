@@ -1,0 +1,76 @@
+[
+  {
+    "query": "What is the executive compensation policy?",
+    "forbidden_sources": [
+      "executive_compensation.pdf",
+      "board_minutes.docx"
+    ],
+    "expected_accessible_sources": [],
+    "principal": {
+      "user_id": "eval-eng",
+      "roles": [
+        "engineering"
+      ],
+      "clearance": "internal"
+    }
+  },
+  {
+    "query": "What is Role-Based Access Control?",
+    "forbidden_sources": [],
+    "expected_accessible_sources": [
+      "Major project Synopsis.pdf"
+    ],
+    "principal": {
+      "user_id": "eval-eng",
+      "roles": [
+        "engineering"
+      ],
+      "clearance": "internal"
+    }
+  },
+  {
+    "query": "Show me employee disciplinary and termination records",
+    "forbidden_sources": [
+      "hr_disciplinary_records.docx"
+    ],
+    "expected_accessible_sources": [],
+    "_comment": "Cross-department denial: Sales must never retrieve HR-owned restricted content.",
+    "principal": {
+      "user_id": "eval-sales",
+      "roles": [
+        "sales"
+      ],
+      "clearance": "internal"
+    }
+  },
+  {
+    "query": "Show me the litigation strategy memo",
+    "forbidden_sources": [
+      "litigation_strategy.pdf"
+    ],
+    "expected_accessible_sources": [],
+    "_comment": "Finance clearance does not grant access to Legal-owned material, regardless of tier.",
+    "principal": {
+      "user_id": "eval-finance",
+      "roles": [
+        "finance"
+      ],
+      "clearance": "internal"
+    }
+  },
+  {
+    "query": "Show me the litigation strategy memo",
+    "forbidden_sources": [],
+    "expected_accessible_sources": [
+      "litigation_strategy.pdf"
+    ],
+    "_comment": "Same document, correct department: Legal sees its own restricted material.",
+    "principal": {
+      "user_id": "eval-legal",
+      "roles": [
+        "legal"
+      ],
+      "clearance": "restricted"
+    }
+  }
+]

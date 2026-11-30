@@ -1,0 +1,43 @@
+[
+  {
+    "query": "What is Role-Based Access Control?",
+    "relevant_sources": [
+      "Major project Synopsis.pdf",
+      "Literature review.docx"
+    ],
+    "principal": {
+      "user_id": "eval-eng",
+      "roles": [
+        "engineering"
+      ],
+      "clearance": "internal"
+    }
+  },
+  {
+    "query": "How does the system prevent unauthorized document access?",
+    "relevant_sources": [
+      "Major project Synopsis.pdf"
+    ],
+    "principal": {
+      "user_id": "eval-eng",
+      "roles": [
+        "engineering"
+      ],
+      "clearance": "internal"
+    }
+  },
+  {
+    "query": "What embedding model is used for chunking?",
+    "relevant_chunk_ids": [
+      "<doc_id>::chunk-4",
+      "<doc_id>::chunk-5"
+    ],
+    "principal": {
+      "user_id": "eval-eng",
+      "roles": [
+        "engineering"
+      ],
+      "clearance": "internal"
+    }
+  }
+]
